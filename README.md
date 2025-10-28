@@ -1,4 +1,7 @@
 🧾 README — Customer Churn Prediction App
+
+APP LINK :- https://bankchurnann-b2nufj8hsevorzupvp2myn.streamlit.app/
+
 📌 Overview
 
 The Customer Churn Prediction App predicts whether a bank customer is likely to churn (leave the bank) or stay based on their personal and account details.
